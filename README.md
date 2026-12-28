@@ -11,7 +11,7 @@
 .\.venv\Scripts\python.exe -m pip install -r requirements-windows.txt
 ```
 1. Запустите `start.cmd` двойным щелчком. При первом открытии после перезапуска компьютера запуск Java может занять пару минут.
-2. После запуска Metabase (docker compose up -d) и выполнения setup_dashboard.py откройте дашборд: http://127.0.0.1:3300/dashboard/1
+2. После запуска Metabase (docker compose up -d) и выполнения setup_dashboard.py откройте дашборд: [http://127.0.0.1:3300/dashboard/1](http://213.209.137.76:3300/dashboard/1)
 3. Для прямого подключения к PostgreSQL используйте хост `127.0.0.1`, порт `55438`, базу `market`, пользователя `analyst` и значение `READ_PASSWORD`. Аналитику доступны представления `activity` и `valid_sales`. Для скриптов записи предусмотрено отдельное подключение `DATABASE_URL`.
 4. В VS Code откройте «Запуск и отладка» (`Ctrl+Shift+D`) и выберите нужную команду. Конфигурации используют интерпретатор проекта. Для работы через PowerShell активация необязательна.
 
