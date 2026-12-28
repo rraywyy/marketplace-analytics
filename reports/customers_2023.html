@@ -1,0 +1,337 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Как вернуть покупателя после первой покупки</title>
+<style>*{box-sizing:border-box}body{margin:0;color:#142d40;background:#edf2f4;font:16px/1.6 "Segoe UI",Arial,sans-serif}
+main{--accent:#00766a;--light:#e2f5ef;max-width:980px;background:white;margin:32px auto;padding:54px 7%;box-shadow:0 10px 40px #1734480a}
+main.customers{--accent:#375eb5;--light:#ecf0fe}header,footer{display:flex;justify-content:space-between;align-items:center;color:var(--accent);font-size:12px;letter-spacing:1px;font-weight:700}
+header{border-bottom:2px solid;padding-bottom:18px}h1{font-size:clamp(34px,5vw,52px);line-height:1.07;letter-spacing:-.04em;margin:36px 0 20px;max-width:780px}
+.lead{font-size:20px;line-height:1.5;color:#394e61}h2{font-size:27px;line-height:1.2;letter-spacing:-.025em;margin:38px 0 14px}
+h3{margin:20px 0 8px}p{margin:10px 0 18px}a,b,summary{color:var(--accent)}.stats{display:grid;grid-template-columns:repeat(3,1fr);margin:26px 0;padding:20px 0;border-block:1px solid #d5dfe6;gap:14px}
+strong,.stats span{display:block}strong{font-size:clamp(21px,3vw,30px);letter-spacing:-.035em;color:var(--accent)}.stats span{font-size:14px}
+figure,.scroll,.stats,aside{break-inside:avoid}figure{margin:24px 0}figcaption{font-weight:650;margin-bottom:12px}
+.bar{display:grid;grid-template-columns:minmax(46px,15%) 1fr minmax(72px,17%);align-items:center;gap:10px;font-size:14px;padding:4px 0}
+.bar b{text-align:right;font-variant-numeric:tabular-nums}.bar div{background:#edf1f3}.bar i{display:block;background:var(--accent);height:15px}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;white-space:nowrap}td,th{padding:9px 10px;text-align:right;border-bottom:1px solid #dae3e8}
+td:first-child,th:first-child{text-align:left}th{background:#16334b;color:white;font-weight:600}tr:nth-child(even){background:#f5f8fa}
+aside{background:var(--light);padding:16px 21px;border-left:4px solid var(--accent);margin:22px 0}details{margin:30px 0}summary{cursor:pointer;font-weight:bold}
+pre{overflow:auto;font:12px/1.5 Consolas,monospace;background:#f4f7f9;padding:16px;white-space:pre-wrap;overflow-wrap:anywhere}
+footer{padding-top:18px;border-top:1px solid #ccd7df;margin-top:30px}h2,h3{break-after:avoid}
+@media(max-width:620px){main{margin:0;padding:25px 5%}header{font-size:10px;display:grid;gap:6px}.stats{grid-template-columns:1fr}.lead{font-size:17px}.bar{font-size:12px}}
+@media print{body{background:white;font-size:11pt}main{margin:0;padding:0;max-width:none;box-shadow:none}*{print-color-adjust:exact}h1{font-size:32pt}h2{font-size:18pt}.scroll{overflow:visible}table{font-size:9pt}details:not([open]){display:none}}
+</style></head><body><main class="customers">
+<header><b>МАРКЕТПЛЕЙС　 /　 2023</b><span>02　/　ПОКУПАТЕЛИ</span></header>
+<h1>Как вернуть покупателя после первой покупки</h1><p class="lead">У 31,57% покупателей продажи были только в один день года. Клиенты с покупками в разные дни дали 86,30% выручки. Первый тест стоит провести среди тех, кто не вернулся за неделю.</p><div class="stats"><div><strong>863 156</strong><span>покупателей за год</span></div><div><strong>15,21%</strong><span>вернулись за 30 дней¹</span></div><div><strong>1 251 722</strong><span>выручка за 90 дней¹ на клиента</span></div></div><p>¹ Для покупателей с первой наблюдаемой в году покупкой с января по сентябрь.
+Этим группам доступны все 90 дней наблюдения. В один визит объединены все оплаченные
+позиции клиента в один календарный день. У клиента могли быть покупки до начала года.</p>
+<h2>Кто приносит выручку</h2><figure><figcaption>Доля годовой выручки по числу активных дней</figcaption><div class="bar"><span>1 дн.</span><div><i style="width:43.154%"></i></div><b>13,70%</b></div><div class="bar"><span>2 дн.</span><div><i style="width:86.180%"></i></div><b>27,35%</b></div><div class="bar"><span>3 дн.</span><div><i style="width:85.733%"></i></div><b>27,21%</b></div><div class="bar"><span>4+ дн.</span><div><i style="width:100.000%"></i></div><b>31,74%</b></div></figure><div class="scroll"><table><thead><tr><th>Дней с покупками</th><th>Клиентов</th><th>Доля базы</th><th>Выручка на клиента</th></tr></thead><tbody><tr><td>1</td><td>272 490</td><td>31,57%</td><td>837 905</td></tr><tr><td>2</td><td>271 608</td><td>31,47%</td><td>1 678 748</td></tr><tr><td>3</td><td>179 564</td><td>20,80%</td><td>2 526 089</td></tr><tr><td>4+</td><td>139 494</td><td>16,16%</td><td>3 792 858</td></tr></tbody></table></div><p>Годовые группы описывают фактическое распределение продаж. Люди, впервые замеченные
+в декабре, успели сделать меньше повторных покупок. Поэтому для выбора момента контакта
+используем группы с одинаковым сроком наблюдения.</p><h2>Когда клиенты возвращаются</h2><figure><figcaption>Вторая покупка на 1–30-й день по месяцу первой покупки</figcaption><div class="bar"><span>Янв</span><div><i style="width:86.852%"></i></div><b>14,12%</b></div><div class="bar"><span>Фев</span><div><i style="width:100.000%"></i></div><b>16,25%</b></div><div class="bar"><span>Мар</span><div><i style="width:94.987%"></i></div><b>15,44%</b></div><div class="bar"><span>Апр</span><div><i style="width:92.840%"></i></div><b>15,09%</b></div><div class="bar"><span>Май</span><div><i style="width:91.976%"></i></div><b>14,95%</b></div><div class="bar"><span>Июн</span><div><i style="width:95.851%"></i></div><b>15,58%</b></div><div class="bar"><span>Июл</span><div><i style="width:92.580%"></i></div><b>15,05%</b></div><div class="bar"><span>Авг</span><div><i style="width:94.804%"></i></div><b>15,41%</b></div><div class="bar"><span>Сен</span><div><i style="width:93.004%"></i></div><b>15,12%</b></div></figure><div class="scroll"><table><thead><tr><th>Месяц</th><th>Клиентов</th><th>Повтор за 30 дн.</th><th>Повтор до дня 90</th><th>Выручка за 90 дн.¹</th></tr></thead><tbody><tr><td>Янв</td><td>137 260</td><td>14,12%</td><td>38,75%</td><td>1 243 393</td></tr><tr><td>Фев</td><td>125 476</td><td>16,25%</td><td>39,66%</td><td>1 269 284</td></tr><tr><td>Мар</td><td>126 236</td><td>15,44%</td><td>38,68%</td><td>1 243 937</td></tr><tr><td>Апр</td><td>84 608</td><td>15,09%</td><td>39,03%</td><td>1 257 366</td></tr><tr><td>Май</td><td>85 109</td><td>14,95%</td><td>39,05%</td><td>1 251 221</td></tr><tr><td>Июн</td><td>70 987</td><td>15,58%</td><td>39,11%</td><td>1 263 518</td></tr><tr><td>Июл</td><td>58 243</td><td>15,05%</td><td>39,13%</td><td>1 249 481</td></tr><tr><td>Авг</td><td>48 563</td><td>15,41%</td><td>38,21%</td><td>1 247 573</td></tr><tr><td>Сен</td><td>42 848</td><td>15,12%</td><td>36,92%</td><td>1 227 965</td></tr></tbody></table></div><p>Из 779 330 покупателей 118 532 вернулись в дни 1–30.
+К концу 89-го дня вернулись 302 965 (38,88%).
+Средняя сумма на клиента за дни 0–89 составила 1 251 722 д. е.,
+из них 839 253 пришлось на первый день и 412 469 на последующие.
+Медиана составила 730 480 д. е. Для оценки общего эффекта важна средняя сумма,
+а медиана помогает проверить, зависит ли результат от нескольких крупных покупок.</p>
+<h2>Нужен ли купон для второй покупки</h2><div class="scroll"><table><thead><tr><th>Скидка в день 0</th><th>Клиентов</th><th>Повтор за 30 дн.</th><th>День 0, д. е.</th><th>Дни 1–89, д. е.</th></tr></thead><tbody><tr><td>0–25%</td><td>194 688</td><td>15,33%</td><td>1 464 392</td><td>415 127</td></tr><tr><td>25–50%</td><td>194 613</td><td>15,26%</td><td>1 054 572</td><td>412 689</td></tr><tr><td>50–75%</td><td>195 127</td><td>15,07%</td><td>628 178</td><td>407 625</td></tr><tr><td>75–100%</td><td>194 902</td><td>15,18%</td><td>211 119</td><td>414 444</td></tr></tbody></table></div><p>Разброс повторных покупок между группами равен 0,26 п. п.
+Группы определены по доле скидки в полной стоимости первого дня, правая граница
+не включена. Денежные столбцы показывают средние значения на покупателя.
+Состав товаров и клиентов отличается, поэтому по такой таблице нельзя приписать
+разницу в возвратах скидке.</p>
+<p>При скидке от 75% доля вернувшихся отличается от группы со скидкой менее 25%
+на -0,14 п. п. Приближённый 95%-й интервал разницы долей по нормальной формуле
+для независимых групп — от -0,37 до 0,08 п. п.
+Средняя оплата первого дня в группе с максимальной скидкой ниже на
+1 253 272 д. е. Начать предлагаю с напоминания без купона.</p>
+<aside><b>Эксперимент на восьмой день</b><br>
+В выборке 750 276 покупателей не вернулись в дни 1–7.
+Из них 89 478 совершили покупку в дни 8–30.
+Базовая доля равна 11,93%. Цель теста — увеличить её до 12,93%.
+При таком эффекте на 10 000 участников тестовой группы пришлось бы 100 дополнительных
+вернувшихся покупателей.</aside>
+<p>Отбирать только покупателей, согласившихся на уведомления. На восьмой день
+случайно разделить их по ID на две равные группы. Контроль получает обычные сообщения,
+тест — ещё одно уведомление с ранее купленным товаром, его текущей ценой и кнопкой
+повторной покупки. Не отправлять уведомление при отсутствии товара. Сохранить таких
+участников в исходной группе для расчёта эффекта.</p>
+<p>Для обнаружения разницы в 1 п. п. нужно примерно 17 062 покупателей в каждой группе
+при двустороннем уровне значимости 5% и мощности 80%. Оценка использует нормальное
+приближение для двух долей. Перед запуском пересчитать размер выборки на аудитории
+с согласиями. Дождаться 30-го дня каждого участника. Проверить долю вернувшихся,
+отписки и последующую выручку за дни 1–89.</p>
+<h2>Что считать ростом LTV</h2>
+<p>Выручка за 90 дней — доступный ориентир для сравнения групп. Для оценки LTV
+потребуются более длинная история, маржа, возвраты и стоимость контакта.
+Масштабировать рассылку стоит, если 95%-й интервал разницы долей лежит выше нуля,
+дополнительная маржа на участника за 90 дней превышает затраты на сообщение,
+а доля отписок выросла не более чем на 0,1 п. п. Последний порог предлагается для пилота.
+При росте частоты без прироста маржи скидки увеличивать не следует.</p>
+<section><h2>Как проверены данные</h2>
+<p>Источником служат дневные выгрузки <a href="http://final-project.simulative.ru/data">API Simulative</a>.
+В архиве 365 дат и 2 030 649 строк. В анализ вошло 1 990 202 строк.
+Исключено 40 447, из них 40 190 с нулевым количеством.
+Проверены дата, идентификаторы, положительные количество и сумма, границы скидки и равенство
+суммы произведению количества на цену после скидки. Суммы приведены в денежных единицах API,
+валюта и масштаб не указаны. В данных нет номера заказа, себестоимости, возвратов и показов.</p>
+<p>Возвратом здесь называется следующий день с покупкой. Суммы за 90 дней включают день первой покупки.</p></section>
+<details><summary>Код расчётов и построения графиков</summary>
+<p>В корне проекта выполните <code>python build_reports.py</code> в окружении с зависимостями
+из requirements.txt. Для SQL достаточно выполнить base.sql, затем customers.sql в одной сессии DuckDB.
+Каждый отчёт использует свой модуль расчётов и общий модуль оформления.</p><h3>base.sql</h3><pre>-- Источники лежат в data/raw. Выполнять из корня проекта в DuckDB.
+CREATE TEMP TABLE raw_sales AS
+SELECT purchase_datetime::DATE AS day, client_id, product_id, quantity,
+       price_per_item, discount_per_item, total_price::BIGINT AS paid,
+       regexp_extract(filename, &#x27;(2023-[0-9]{2}-[0-9]{2})&#x27;, 1)::DATE AS source_day
+FROM read_json_auto(&#x27;data/raw/2023-*.json.gz&#x27;, filename=true, union_by_name=true);
+
+CREATE TEMP TABLE paid_sales AS
+SELECT day, client_id, product_id, quantity, paid,
+       (quantity * price_per_item)::BIGINT AS full_value
+FROM raw_sales
+WHERE day = source_day AND client_id &gt;= 0 AND product_id &gt;= 0
+  AND quantity &gt; 0 AND price_per_item &gt; 0 AND paid &gt; 0
+  AND discount_per_item BETWEEN 0 AND price_per_item
+  AND paid = quantity * (price_per_item - discount_per_item);
+
+CREATE TEMP TABLE quality AS
+SELECT count(*) AS n_raw, count(DISTINCT source_day) AS days,
+       count(*) FILTER(WHERE quantity=0) AS zero_qty,
+       count(*) FILTER(WHERE day IS NULL OR day&lt;&gt;source_day) AS wrong_date,
+       (SELECT count(*) FROM paid_sales) AS n_paid,
+       (SELECT sum(paid) FROM paid_sales) AS revenue
+FROM raw_sales;
+</pre><h3>customers.sql</h3><pre>-- Повтором считаем другой календарный день с оплаченной позицией.
+CREATE TEMP TABLE buyer_days AS
+SELECT client_id, day, sum(paid) AS paid, sum(full_value) AS gross
+FROM paid_sales GROUP BY 1,2;
+
+CREATE TEMP TABLE buyers AS
+WITH visits AS (
+  SELECT *, min(day) OVER (PARTITION BY client_id) AS first_day
+  FROM buyer_days
+)
+SELECT client_id, first_day, count(*) AS active_days, sum(paid) AS annual,
+       min(day-first_day) FILTER(WHERE day&gt;first_day) AS gap,
+       sum(paid) FILTER(WHERE day-first_day&lt;90) AS value90,
+       sum(paid) FILTER(WHERE day=first_day) AS initial,
+       100*(1-sum(paid) FILTER(WHERE day=first_day)/
+              sum(gross) FILTER(WHERE day=first_day)) AS discount
+FROM visits GROUP BY 1,2;
+
+CREATE TEMP TABLE frequency AS
+SELECT CASE WHEN active_days=1 THEN &#x27;1&#x27; WHEN active_days=2 THEN &#x27;2&#x27;
+            WHEN active_days=3 THEN &#x27;3&#x27; ELSE &#x27;4+&#x27; END AS visits,
+       count(*) AS n, 100*sum(annual)/sum(sum(annual)) OVER () AS share,
+       avg(annual) AS average
+FROM buyers GROUP BY 1 ORDER BY 1;
+
+-- Полные окна 0…89 дней для когорт января–сентября.
+CREATE TEMP TABLE mature AS
+SELECT * FROM buyers WHERE first_day &lt; DATE &#x27;2023-10-01&#x27;;
+
+CREATE TEMP TABLE cohorts AS
+SELECT month(first_day) AS m, count(*) AS n,
+       100*count(*) FILTER(WHERE gap&lt;=30)/count(*) AS r30,
+       100*count(*) FILTER(WHERE gap&lt;90)/count(*) AS r90,
+       avg(value90) AS value90
+FROM mature GROUP BY 1 ORDER BY 1;
+
+CREATE TEMP TABLE promo AS
+SELECT CASE WHEN discount&lt;25 THEN &#x27;0–25%&#x27; WHEN discount&lt;50 THEN &#x27;25–50%&#x27;
+            WHEN discount&lt;75 THEN &#x27;50–75%&#x27; ELSE &#x27;75–100%&#x27; END AS bucket,
+       count(*) AS n, 100*count(*) FILTER(WHERE gap&lt;=30)/count(*) AS r30,
+       avg(initial) AS initial, avg(value90-initial) AS later
+FROM mature GROUP BY 1 ORDER BY 1;
+
+CREATE TEMP TABLE retention AS
+SELECT count(*) AS n, count(*) FILTER(WHERE gap&lt;=30) AS returned30,
+       count(*) FILTER(WHERE gap&lt;90) AS returned90,
+       count(*) FILTER(WHERE gap IS NULL OR gap&gt;7) AS eligible,
+       count(*) FILTER(WHERE gap BETWEEN 8 AND 30) AS late,
+       avg(value90) AS average, median(value90) AS med,
+       avg(initial) AS first_paid, avg(value90-initial) AS later
+FROM mature;
+</pre><h3>customers.py</h3><pre>from math import ceil
+from .formatting import MONTHS, chart, document, metrics, n, pct, rows, table
+
+
+def report(db, quality, partial):
+    frequency = rows(db, &quot;SELECT * FROM frequency ORDER BY visits&quot;)
+    cohorts = rows(db, &quot;SELECT * FROM cohorts ORDER BY m&quot;)
+    promo = rows(db, &quot;SELECT * FROM promo ORDER BY bucket&quot;)
+    r = rows(db, &quot;SELECT * FROM retention&quot;)[0]
+    clients = sum(g[&quot;n&quot;] for g in frequency)
+    single = frequency[0][&quot;n&quot;]
+    p = r[&quot;late&quot;]/r[&quot;eligible&quot;]
+    goal = p + .01
+    midpoint = (p+goal)/2
+    sample = ceil(((1.96*(2*midpoint*(1-midpoint))**.5 +
+                    .84*(p*(1-p)+goal*(1-goal))**.5)/.01)**2)
+    lead = (f&#x27;У {pct(100*single/clients)} покупателей продажи были только в один день года. &#x27;
+            f&#x27;Клиенты с покупками в разные дни дали {pct(100-frequency[0][&quot;share&quot;])} выручки. &#x27;
+            &#x27;Первый тест стоит провести среди тех, кто не вернулся за неделю.&#x27;)
+    body = metrics([(&quot;покупателей за год&quot;, n(clients)),
+                    (&quot;вернулись за 30 дней¹&quot;, pct(100*r[&quot;returned30&quot;]/r[&quot;n&quot;])),
+                    (&quot;выручка за 90 дней¹ на клиента&quot;, n(r[&quot;average&quot;]))])
+    body += &quot;&quot;&quot;&lt;p&gt;¹ Для покупателей с первой наблюдаемой в году покупкой с января по сентябрь.
+Этим группам доступны все 90 дней наблюдения. В один визит объединены все оплаченные
+позиции клиента в один календарный день. У клиента могли быть покупки до начала года.&lt;/p&gt;
+&lt;h2&gt;Кто приносит выручку&lt;/h2&gt;&quot;&quot;&quot;
+    body += chart(&quot;Доля годовой выручки по числу активных дней&quot;,
+                  [(x[&quot;visits&quot;]+&quot; дн.&quot;, x[&quot;share&quot;]) for x in frequency], &quot;%&quot;, 2)
+    body += table([&quot;Дней с покупками&quot;, &quot;Клиентов&quot;, &quot;Доля базы&quot;, &quot;Выручка на клиента&quot;],
+                  [(x[&quot;visits&quot;],n(x[&quot;n&quot;]),pct(100*x[&quot;n&quot;]/clients),n(x[&quot;average&quot;])) for x in frequency])
+    body += &quot;&quot;&quot;&lt;p&gt;Годовые группы описывают фактическое распределение продаж. Люди, впервые замеченные
+в декабре, успели сделать меньше повторных покупок. Поэтому для выбора момента контакта
+используем группы с одинаковым сроком наблюдения.&lt;/p&gt;&lt;h2&gt;Когда клиенты возвращаются&lt;/h2&gt;&quot;&quot;&quot;
+    body += chart(&quot;Вторая покупка на 1–30-й день по месяцу первой покупки&quot;,
+                  [(MONTHS[x[&quot;m&quot;]-1], x[&quot;r30&quot;]) for x in cohorts], &quot;%&quot;, 2)
+    body += table([&quot;Месяц&quot;, &quot;Клиентов&quot;, &quot;Повтор за 30 дн.&quot;, &quot;Повтор до дня 90&quot;, &quot;Выручка за 90 дн.¹&quot;],
+                  [(MONTHS[x[&quot;m&quot;]-1],n(x[&quot;n&quot;]),pct(x[&quot;r30&quot;]),pct(x[&quot;r90&quot;]),n(x[&quot;value90&quot;])) for x in cohorts])
+    body += f&quot;&quot;&quot;&lt;p&gt;Из {n(r[&#x27;n&#x27;])} покупателей {n(r[&#x27;returned30&#x27;])} вернулись в дни 1–30.
+К концу 89-го дня вернулись {n(r[&#x27;returned90&#x27;])} ({pct(100*r[&#x27;returned90&#x27;]/r[&#x27;n&#x27;])}).
+Средняя сумма на клиента за дни 0–89 составила {n(r[&#x27;average&#x27;])} д. е.,
+из них {n(r[&#x27;first_paid&#x27;])} пришлось на первый день и {n(r[&#x27;later&#x27;])} на последующие.
+Медиана составила {n(r[&#x27;med&#x27;])} д. е. Для оценки общего эффекта важна средняя сумма,
+а медиана помогает проверить, зависит ли результат от нескольких крупных покупок.&lt;/p&gt;
+&lt;h2&gt;Нужен ли купон для второй покупки&lt;/h2&gt;&quot;&quot;&quot;
+    body += table([&quot;Скидка в день 0&quot;, &quot;Клиентов&quot;, &quot;Повтор за 30 дн.&quot;, &quot;День 0, д. е.&quot;, &quot;Дни 1–89, д. е.&quot;],
+                  [(g[&quot;bucket&quot;],n(g[&quot;n&quot;]),pct(g[&quot;r30&quot;]),n(g[&quot;initial&quot;]),n(g[&quot;later&quot;])) for g in promo])
+    spread = max(g[&quot;r30&quot;] for g in promo)-min(g[&quot;r30&quot;] for g in promo)
+    low, high = promo[0], promo[-1]
+    diff = high[&quot;r30&quot;]-low[&quot;r30&quot;]
+    half_width = 1.96 * sum(g[&quot;r30&quot;]*(100-g[&quot;r30&quot;])/g[&quot;n&quot;] for g in (low,high))**.5
+    body += f&quot;&quot;&quot;&lt;p&gt;Разброс повторных покупок между группами равен {n(spread,2)} п. п.
+Группы определены по доле скидки в полной стоимости первого дня, правая граница
+не включена. Денежные столбцы показывают средние значения на покупателя.
+Состав товаров и клиентов отличается, поэтому по такой таблице нельзя приписать
+разницу в возвратах скидке.&lt;/p&gt;
+&lt;p&gt;При скидке от 75% доля вернувшихся отличается от группы со скидкой менее 25%
+на {n(diff,2)} п. п. Приближённый 95%-й интервал разницы долей по нормальной формуле
+для независимых групп — от {n(diff-half_width,2)} до {n(diff+half_width,2)} п. п.
+Средняя оплата первого дня в группе с максимальной скидкой ниже на
+{n(low[&#x27;initial&#x27;]-high[&#x27;initial&#x27;])} д. е. Начать предлагаю с напоминания без купона.&lt;/p&gt;
+&lt;aside&gt;&lt;b&gt;Эксперимент на восьмой день&lt;/b&gt;&lt;br&gt;
+В выборке {n(r[&#x27;eligible&#x27;])} покупателей не вернулись в дни 1–7.
+Из них {n(r[&#x27;late&#x27;])} совершили покупку в дни 8–30.
+Базовая доля равна {pct(100*p)}. Цель теста — увеличить её до {pct(100*goal)}.
+При таком эффекте на 10 000 участников тестовой группы пришлось бы 100 дополнительных
+вернувшихся покупателей.&lt;/aside&gt;
+&lt;p&gt;Отбирать только покупателей, согласившихся на уведомления. На восьмой день
+случайно разделить их по ID на две равные группы. Контроль получает обычные сообщения,
+тест — ещё одно уведомление с ранее купленным товаром, его текущей ценой и кнопкой
+повторной покупки. Не отправлять уведомление при отсутствии товара. Сохранить таких
+участников в исходной группе для расчёта эффекта.&lt;/p&gt;
+&lt;p&gt;Для обнаружения разницы в 1 п. п. нужно примерно {n(sample)} покупателей в каждой группе
+при двустороннем уровне значимости 5% и мощности 80%. Оценка использует нормальное
+приближение для двух долей. Перед запуском пересчитать размер выборки на аудитории
+с согласиями. Дождаться 30-го дня каждого участника. Проверить долю вернувшихся,
+отписки и последующую выручку за дни 1–89.&lt;/p&gt;
+&lt;h2&gt;Что считать ростом LTV&lt;/h2&gt;
+&lt;p&gt;Выручка за 90 дней — доступный ориентир для сравнения групп. Для оценки LTV
+потребуются более длинная история, маржа, возвраты и стоимость контакта.
+Масштабировать рассылку стоит, если 95%-й интервал разницы долей лежит выше нуля,
+дополнительная маржа на участника за 90 дней превышает затраты на сообщение,
+а доля отписок выросла не более чем на 0,1 п. п. Последний порог предлагается для пилота.
+При росте частоты без прироста маржи скидки увеличивать не следует.&lt;/p&gt;&quot;&quot;&quot;
+    return document(&quot;customers&quot;, &quot;Как вернуть покупателя после первой покупки&quot;, lead, body, quality,
+                    &quot;Возвратом здесь называется следующий день с покупкой. Суммы за 90 дней включают день первой покупки.&quot;,
+                    partial)
+</pre><h3>formatting.py</h3><pre>&quot;&quot;&quot;Общие элементы двух автономных HTML-документов. Внешние ресурсы не нужны.&quot;&quot;&quot;
+from html import escape
+from pathlib import Path
+
+HERE = Path(__file__).parent
+MONTHS = &quot;Янв Фев Мар Апр Май Июн Июл Авг Сен Окт Ноя Дек&quot;.split()
+
+
+def n(x, digits=0):
+    return f&quot;{x:,.{digits}f}&quot;.replace(&quot;,&quot;, &quot; &quot;).replace(&quot;.&quot;, &quot;,&quot;)
+
+
+def pct(x):
+    return n(x, 2) + &quot;%&quot;
+
+
+def rows(db, query):
+    data = db.execute(query)
+    return [dict(zip([c[0] for c in data.description], row)) for row in data.fetchall()]
+
+
+def table(columns, data):
+    def tr(items, tag):
+        return &quot;&lt;tr&gt;&quot; + &quot;&quot;.join(f&quot;&lt;{tag}&gt;{escape(str(v))}&lt;/{tag}&gt;&quot; for v in items) + &quot;&lt;/tr&gt;&quot;
+    return (&#x27;&lt;div class=&quot;scroll&quot;&gt;&lt;table&gt;&lt;thead&gt;&#x27; + tr(columns, &quot;th&quot;) + &quot;&lt;/thead&gt;&lt;tbody&gt;&quot;
+            + &quot;&quot;.join(tr(item, &quot;td&quot;) for item in data) + &quot;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;&quot;)
+
+
+def chart(title, data, unit=&quot;&quot;, digits=1):
+    top = max(x for _, x in data) or 1
+    bars = &quot;&quot;.join(f&#x27;&lt;div class=&quot;bar&quot;&gt;&lt;span&gt;{label}&lt;/span&gt;&lt;div&gt;&lt;i style=&quot;width:{100*x/top:.3f}%&quot;&gt;&lt;/i&gt;&lt;/div&gt;&#x27;
+                   f&#x27;&lt;b&gt;{n(x,digits)}{unit}&lt;/b&gt;&lt;/div&gt;&#x27; for label, x in data)
+    return f&quot;&lt;figure&gt;&lt;figcaption&gt;{title}&lt;/figcaption&gt;{bars}&lt;/figure&gt;&quot;
+
+
+def metrics(values):
+    return &#x27;&lt;div class=&quot;stats&quot;&gt;&#x27; + &quot;&quot;.join(
+        f&#x27;&lt;div&gt;&lt;strong&gt;{v}&lt;/strong&gt;&lt;span&gt;{label}&lt;/span&gt;&lt;/div&gt;&#x27; for label, v in values
+    ) + &quot;&lt;/div&gt;&quot;
+
+
+def document(topic, title, lead, content, quality, appendix, partial):
+    files = (&quot;base.sql&quot;, topic + &quot;.sql&quot;, topic + &quot;.py&quot;, &quot;formatting.py&quot;, &quot;../build_reports.py&quot;)
+    code = &quot;&quot;.join(f&quot;&lt;h3&gt;{f}&lt;/h3&gt;&lt;pre&gt;{escape((HERE/f).read_text(encoding=&#x27;utf-8&#x27;))}&lt;/pre&gt;&quot;
+                   for f in files)
+    badge = &quot;01　/　АССОРТИМЕНТ&quot; if topic==&quot;products&quot; else &quot;02　/　ПОКУПАТЕЛИ&quot;
+    warning = &quot;&quot;
+    if partial:
+        warning = (f&#x27;&lt;aside&gt;Промежуточный расчёт. В выборке {quality[&quot;days&quot;]} из 365 дней. &#x27;
+                   &#x27;Пропуски занижают частоту покупок и активность товаров. &#x27;
+                   &#x27;Пересчитайте после полной загрузки.&lt;/aside&gt;&#x27;)
+    css = (HERE / &quot;style.css&quot;).read_text(encoding=&quot;utf-8&quot;)
+    return f&quot;&quot;&quot;&lt;!doctype html&gt;&lt;html lang=&quot;ru&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;&lt;title&gt;{title}&lt;/title&gt;
+&lt;style&gt;{css}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;main class=&quot;{topic}&quot;&gt;
+&lt;header&gt;&lt;b&gt;МАРКЕТПЛЕЙС　 /　 2023&lt;/b&gt;&lt;span&gt;{badge}&lt;/span&gt;&lt;/header&gt;
+{warning}&lt;h1&gt;{title}&lt;/h1&gt;&lt;p class=&quot;lead&quot;&gt;{lead}&lt;/p&gt;{content}
+&lt;section&gt;&lt;h2&gt;Как проверены данные&lt;/h2&gt;
+&lt;p&gt;Источником служат дневные выгрузки &lt;a href=&quot;http://final-project.simulative.ru/data&quot;&gt;API Simulative&lt;/a&gt;.
+В архиве {quality[&#x27;days&#x27;]} дат и {n(quality[&#x27;n_raw&#x27;])} строк. В анализ вошло {n(quality[&#x27;n_paid&#x27;])} строк.
+Исключено {n(quality[&#x27;n_raw&#x27;]-quality[&#x27;n_paid&#x27;])}, из них {n(quality[&#x27;zero_qty&#x27;])} с нулевым количеством.
+Проверены дата, идентификаторы, положительные количество и сумма, границы скидки и равенство
+суммы произведению количества на цену после скидки. Суммы приведены в денежных единицах API,
+валюта и масштаб не указаны. В данных нет номера заказа, себестоимости, возвратов и показов.&lt;/p&gt;
+&lt;p&gt;{appendix}&lt;/p&gt;&lt;/section&gt;
+&lt;details&gt;&lt;summary&gt;Код расчётов и построения графиков&lt;/summary&gt;
+&lt;p&gt;В корне проекта выполните &lt;code&gt;python build_reports.py&lt;/code&gt; в окружении с зависимостями
+из requirements.txt. Для SQL достаточно выполнить base.sql, затем {topic}.sql в одной сессии DuckDB.
+Каждый отчёт использует свой модуль расчётов и общий модуль оформления.&lt;/p&gt;{code}&lt;/details&gt;
+&lt;footer&gt;Аналитика продаж　 /　 01.01–31.12.2023&lt;/footer&gt;&lt;/main&gt;&lt;/body&gt;&lt;/html&gt;&quot;&quot;&quot;
+</pre><h3>../build_reports.py</h3><pre>&quot;&quot;&quot;Построение двух автономных отчётов из локального архива JSON.&quot;&quot;&quot;
+import os
+import duckdb
+from market.config import ROOT
+from research import customers, products
+
+
+def build():
+    os.chdir(ROOT)
+    output = ROOT / &quot;reports&quot;
+    output.mkdir(exist_ok=True)
+    with duckdb.connect() as db:
+        db.execute(&quot;SET threads=4&quot;)
+        db.execute(&quot;SET memory_limit=&#x27;2GB&#x27;&quot;)
+        db.execute((ROOT / &quot;research/base.sql&quot;).read_text(encoding=&quot;utf-8&quot;))
+        result = db.execute(&quot;SELECT * FROM quality&quot;)
+        q = dict(zip([column[0] for column in result.description], result.fetchone()))
+        print(q)
+        if q[&quot;days&quot;] != 365 or q[&quot;wrong_date&quot;]:
+            raise SystemExit(&quot;Нужны все 365 дней без пустых или ошибочных дат. Выполните python backfill.py&quot;)
+        for topic, module in [(&quot;products&quot;, products), (&quot;customers&quot;, customers)]:
+            db.execute((ROOT / f&quot;research/{topic}.sql&quot;).read_text(encoding=&quot;utf-8&quot;))
+            path = output / f&quot;{topic}_2023.html&quot;
+            path.write_text(module.report(db, q, False), encoding=&quot;utf-8&quot;)
+            print(path)
+
+
+if __name__ == &quot;__main__&quot;:
+    build()
+</pre></details>
+<footer>Аналитика продаж　 /　 01.01–31.12.2023</footer></main></body></html>

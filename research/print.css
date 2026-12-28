@@ -1,0 +1,10 @@
+@page{size:A4;margin:16mm}
+body{font:15px/1.48 "Segoe UI",sans-serif}main{width:178mm}
+article{width:178mm;height:263mm;position:relative;break-after:page}
+article:last-child{break-after:auto}header{padding-bottom:10px}
+footer{position:absolute;bottom:0;width:100%;margin:0;padding:10px 0 0}
+h1{font-size:36px;margin:24px 0 16px}.lead{font-size:18px}
+h2{margin:22px 0 12px;font-size:23px}
+td,th{padding:7px 8px}figure{margin:14px 0}.stats{margin:16px 0;padding:14px 0}
+.stats span{font-size:13px}strong{font-size:26px}pre{font:12px/1.32 Consolas,monospace}
+.bar{padding:3px 0}p{margin:10px 0 14px}aside{margin:14px 0}
